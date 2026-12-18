@@ -1,0 +1,8 @@
+component,monthly quantity,est. cost (USD)
+Ingestion: Amazon Data Firehose,"1,200 GB/month",34.8
+Storage: Amazon S3 Standard,"1,611 GB-month",37.05
+ETL: AWS Glue (Spark job),30 DPU-hours,13.2
+Catalog: Glue Data Catalog,< 1 M objects (free tier),0.0
+Queries: Amazon Athena,14.38 TB scanned,71.89
+TOTAL serverless (pay-per-use),,156.94
+"For comparison: always-on 3-node cluster (3 x m5.xlarge EC2, compute only)",3 x 730 h,420.48

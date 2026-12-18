@@ -1,0 +1,16 @@
+product,category,units,revenue_rs,revenue_share_pct,cumulative_pct,abc_class
+Basmati Rice 5 kg,Staples,5627,2751603.0,28.4,28.4,A
+Wheat Atta 10 kg,Staples,3196,1454180.0,15.0,43.4,A
+Sunflower Oil 1 L,Staples,6418,1014044.0,10.5,53.9,A
+Milk 1 L,Dairy,17433,976248.0,10.1,63.9,A
+Toor Dal 1 kg,Staples,4543,781396.0,8.1,72.0,A
+Paneer 200 g,Dairy,3741,355395.0,3.7,75.7,B
+Detergent 1 kg,Household,2768,354304.0,3.7,79.3,B
+Bread 400 g,Bakery,7683,345735.0,3.6,82.9,B
+Biscuits Pack,Snacks,10212,306360.0,3.2,86.1,B
+Curd 500 g,Dairy,7867,275345.0,2.8,88.9,B
+Shampoo 340 ml,Personal Care,1115,262025.0,2.7,91.6,B
+Potato Chips,Snacks,12465,249300.0,2.6,94.2,C
+Dishwash Liquid,Household,1978,217580.0,2.2,96.4,C
+Bath Soap,Personal Care,4614,193788.0,2.0,98.4,C
+Instant Noodles,Snacks,10841,151774.0,1.6,100.0,C

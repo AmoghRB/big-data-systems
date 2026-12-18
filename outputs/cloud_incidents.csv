@@ -1,0 +1,3 @@
+type,start (IST),end,failed requests,peak per 5 min,max z-score,main cause
+auth-failure spike,Wed 11 Nov 02:40,03:00,2431,625,624.9,/api/login 401 x2431
+server-error spike,Fri 13 Nov 20:10,20:55,414,54,53.3,/api/payment 503 x225; /api/payment 504 x133

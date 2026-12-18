@@ -1,0 +1,9 @@
+status,class,requests,pct
+200,2xx success,192614,97.38
+401,4xx client error,2781,1.41
+404,4xx client error,725,0.37
+500,5xx server error,687,0.35
+503,5xx server error,585,0.3
+504,5xx server error,242,0.12
+502,5xx server error,124,0.06
+429,4xx client error,45,0.02

@@ -1,0 +1,5 @@
+patient_id,first window start,last window end,max abnormal readings in 2 min,main alert type
+P02,2026-11-23 10:05:30,2026-11-23 10:09:00,20,LOW_HEART_RATE
+P03,2026-11-23 10:01:30,2026-11-23 10:06:00,45,LOW_SPO2
+P05,2026-11-23 10:03:30,2026-11-23 10:10:30,60,FEVER
+P07,2026-11-23 10:00:00,2026-11-23 10:04:00,30,HIGH_HEART_RATE

@@ -1,0 +1,63 @@
+{
+  "Hive": {
+    "transactions loaded": 60000,
+    "raw CSV MB": 4.43,
+    "Parquet MB": 1.03,
+    "pruned query reads % of data": 20.1,
+    "total revenue (Rs)": 9689077.0,
+    "best seller": "Milk 1 L",
+    "top branch": "Jayanagar",
+    "weekday peak hour": 19,
+    "weekend peak hour": 19,
+    "festive uplift %": 22.2,
+    "A-class items": 5
+  },
+  "Kafka": {
+    "events published": 1448,
+    "producer events/s": 9051,
+    "events consumed": 1448,
+    "alerts published": 4,
+    "congestion-prone junctions (>= 5% congested)": "Silk Board, KR Puram",
+    "congestion episodes": 2,
+    "consumer lag after processing": 0
+  },
+  "Flink": {
+    "readings in stream": 2400,
+    "out-of-order arrivals": 352,
+    "ran on real Flink": true,
+    "alert records": 220,
+    "1-min windows": 80,
+    "escalated patients": "P02, P03, P05, P07",
+    "transient-only patients": "P08"
+  },
+  "MongoDB": {
+    "real server": true,
+    "documents inserted": 20000,
+    "insert docs/s": 116881,
+    "discontinued deleted": 386,
+    "budget 5G mobiles found": 98,
+    "query ms without index": 3.948,
+    "query ms with index": 0.626,
+    "docs examined without index": 19614,
+    "docs examined with index": 173,
+    "SQL rows per product page": 10.4,
+    "ms per page (Mongo / SQLite)": "0.093 / 0.016"
+  },
+  "Cloud": {
+    "log lines": 197900,
+    "raw MB": 27.4,
+    "valid rows": 197803,
+    "malformed lines": 97,
+    "curated MB": 3.13,
+    "compression x": 8.8,
+    "server error % overall": 0.83,
+    "worst endpoint": "/api/payment",
+    "incidents detected": 2,
+    "weekday peak hour": 20,
+    "weekend peak hour": 20,
+    "busiest day": "Sat 2026-11-14",
+    "genuine peak minute": "Sat 14 Nov 20:12 (65 req/min)",
+    "estimated serverless USD/month": 156.94,
+    "always-on cluster USD/month": 420.48
+  }
+}

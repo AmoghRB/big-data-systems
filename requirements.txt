@@ -1,0 +1,8 @@
+pyspark>=4.0
+kafka-python>=2.0
+pymongo>=4.0
+mongomock
+apache-flink>=2.0
+pandas
+numpy
+matplotlib

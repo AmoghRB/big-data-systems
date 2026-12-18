@@ -1,0 +1,7 @@
+aspect,MongoDB (document model),"Relational (SQLite, normalised)"
+Read one full product page,"1 indexed find_one, 1 document returned",3-table JOIN returning 10.4 rows on average (specs x reviews)
+Measured time per product page,0.093 ms (client-server over TCP),"0.016 ms (in-process SQLite, no network)"
+Category-specific attributes,"nested 'specs' object, typed values (int, bool, array)","EAV rows: every value stored as TEXT, needs pivoting"
+Add a new category (smartwatch),0 schema changes: the document was inserted directly,"new attributes need ALTER TABLE ... ADD COLUMN, or untyped EAV rows"
+Integrity rules,"$jsonSchema validator (optional, per collection)","foreign keys, types and constraints always enforced"
+Scaling out,"sharding on sku/category plus replica sets, built in",mainly vertical; sharding needs extra design

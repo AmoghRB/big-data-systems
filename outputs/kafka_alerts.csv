@@ -1,0 +1,5 @@
+alert,junction_id,junction,event_time,avg_speed_kmph,vehicle_count,rule
+CONGESTION_STARTED,J01,Silk Board,2026-11-23T08:47:00,19.4,121,speed<20 & count>=80 for 3 readings
+CONGESTION_STARTED,J02,KR Puram,2026-11-23T08:52:00,17.5,119,speed<20 & count>=80 for 3 readings
+CONGESTION_CLEARED,J02,KR Puram,2026-11-23T09:08:00,22.9,114,speed<20 & count>=80 for 3 readings
+CONGESTION_CLEARED,J01,Silk Board,2026-11-23T09:20:00,24.2,114,speed<20 & count>=80 for 3 readings

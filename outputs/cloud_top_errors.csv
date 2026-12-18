@@ -1,0 +1,9 @@
+endpoint,status,errors
+/api/login,401,2781
+/api/payment,503,300
+/api/search,404,296
+/api/product/{id},404,231
+/api/search,500,207
+/api/payment,504,180
+/api/product/{id},500,175
+/api/cart,404,106

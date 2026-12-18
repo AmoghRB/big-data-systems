@@ -1,0 +1,3 @@
+indexes,client median (ms),winning plan,keys examined,documents examined,documents returned,server time (ms)
+"_id, sku only",3.948,SORT <- COLLSCAN,0,19614,173,3
++ category_brand_price,0.626,FETCH <- IXSCAN,173,173,173,0
